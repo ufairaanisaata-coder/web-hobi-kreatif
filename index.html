@@ -1,0 +1,65 @@
+<html>
+    <head>
+        <title>Generator Skill</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <div class="kotak-mesin">
+        <h1>Generator Skill Unik</h1>
+
+        <p>
+            Masukkan namamu untuk 
+            melihat skill tersembunyimu
+        </p>
+
+        <input
+        type="text"
+        id="namainput"
+        placeholder="Ketik namamu...">
+
+        <button onclick="cekSkill()">
+            Cek Sekarang!
+        </button>
+
+        <h2 id="hasilSkill">
+            Skill belum terdeteksi...
+        </h2>
+    </div>
+
+    <script>
+
+function cekSkill() {
+    let nama = document.getElementById("namainput").value;
+
+    let daftarSkill = [
+        "aufa",
+        "rajendra",
+        "adhyasta",
+        "bintang",
+        "nafis",
+        "fattah",
+        "azzam p",
+        "jarrar",
+        "winner",
+        "keanu",
+        "ninoy",
+        "shano",
+        "athar",
+        "hafizh r",
+        "hisyam",
+        "ojan",
+        "akmal",
+        "fadhil",
+        "jomblo",
+    ];
+
+    let acak = Math.floor(Math.random() * daftarSkill.length);
+    let skillPilihan = daftarSkill[acak];
+
+    document.getElementById("hasilSkill").innerText =
+        nama + ", skill unikmu: " + skillPilihan;
+}
+
+    </script>
+
+</body>
